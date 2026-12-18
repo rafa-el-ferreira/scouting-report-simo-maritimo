@@ -77,4 +77,4 @@ Statistics are sourced from **Wyscout** under a personal licence. To respect the
 
 **Rafael Ferreira** – Data Analyst | MSc Data Analytics in Football (Sports Data Campus / UCAM) | UEFA B
 
-📧 [rafa_ferreira_8@hotmail.com](mailto:rafa_ferreira_8@hotmail.com)
+📧 [rafa_ferreira_8@hotmail.com](mailto:rafa_ferreira_8@hotmail.com) · [LinkedIn](https://www.linkedin.com/in/rafael-aragao-ferreira)
